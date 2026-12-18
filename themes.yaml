@@ -1,0 +1,77 @@
+# Your themes: the groups you see your work in. Every paper in papers.yaml goes into exactly one
+# theme. List related themes next to each other: the map places them in this order around a ring.
+# These seven are a first draft, sorted by topic; rename them and move papers until they feel right.
+# Policing technology sits between workforce (drones and response times) and oversight (body cameras).
+#
+#   name     the theme's name, shown on the map
+#   color    optional; a default color is used if you leave it out
+#   papers   the keys of its papers (from papers.yaml)
+#   also     optional, with layout: overlap only: papers from another theme that belong here too
+#
+# layout: bubbles (the default) draws each theme as its own bubble.
+#         overlap draws two or three themes as overlapping circles (needs three themes or fewer).
+# timeline: switch (the default): Map and Timeline links swap the two views.
+#           beside: on a wide screen, the map and the timeline sit side by side.
+layout: bubbles
+timeline: switch
+
+themes:
+  - name: False confessions and interrogation
+    color: '#a8003b'
+    papers: [mourtgos2026deceptive, mourtgos2026laboratory, mourtgos2026recalibrating,
+             mourtgos2026reply, mourtgos2026signal]
+  - name: Victims and investigations
+    color: '#7b5e8f'
+    papers: [mastracci2021emotional, mourtgos2021rapechapter, mourtgos2021rapetraining,
+             mourtgos2021sak, richards2021dv]
+  - name: Crime policy and evaluation
+    color: '#5f8a3a'
+    papers: [boehme2026mac, mourtgos2026entropy, mourtgos2026pvalues, boehme2025decrim,
+             tregle2025hotspots, mourtgos2020prosecutorial]
+  - name: Police workforce and de-policing
+    color: '#b07d1a'
+    papers: [boehme2026shortages, somers2026thick, adams2024face, boehme2024lapd, mourtgos2024staffing,
+             nix2024pullback, adams2023turnover, mourtgos2023proactivity, sierraarevalo2023waroncops,
+             mourtgos2022turnover, mourtgos2021covid, mourtgos2019rhetoric, mourtgos2018arrest]
+  - name: Policing technology
+    color: '#2f7f7a'
+    papers: [mourtgos2026drones, mourtgos2026alpr, robinson2026bwc, mourtgos2025dronesprereg,
+             schiff2025ai, adams2021bwc]
+  - name: "Oversight, trust and accountability"
+    color: '#5a5ea8'
+    papers: [fabila2026indecent, adams2025topdown, schiff2025oversight, wise2025trust,
+             mourtgos2024speaking, wise2024chapter, mourtgos2020trust]
+  - name: Use of force and public judgment
+    color: '#0b4f6c'
+    papers: [adams2026avertogenic, mourtgos2026barnes, mourtgos2026headlines, mourtgos2026pursuits,
+             adams2025handbook, adams2024defanged, mourtgos2024dissertation, mourtgos2022ordinality,
+             mourtgos2020perceptions]
+
+# Links come from the words papers share. Fix them by hand where the words mislead (all optional).
+#
+# cut: links to leave out, because two papers share words but not a topic
+cut:
+  - [mourtgos2021sak, adams2024defanged]                 # same method (time series), different topics
+  - [mourtgos2021covid, adams2024defanged]               # same method, different topics
+  - [mourtgos2026drones, mourtgos2021covid]              # share only a few generic words
+  - [adams2024face, mourtgos2026barnes]                  # share only survey-experiment words
+  - [tregle2025hotspots, schiff2025oversight]            # share only "legitimacy" words
+  - [tregle2025hotspots, wise2025trust]                  # share only "trust" words
+  - [mourtgos2026entropy, adams2025handbook]             # share only generic words
+  - [mourtgos2026pvalues, adams2026avertogenic]          # share only generic words
+  - [mourtgos2026recalibrating, adams2026avertogenic]    # share "risk" and "justice", not a topic
+  - [mourtgos2026signal, adams2026avertogenic]           # share "risk", not a topic
+  - [adams2025topdown, mourtgos2024dissertation]         # share "public opinion", not a topic
+  - [mourtgos2024speaking, mourtgos2024dissertation]     # share "public opinion", not a topic
+
+# add: links to add, because two papers belong together though their words differ: [paper, paper, why]
+add:
+  - [mourtgos2024dissertation, mourtgos2026headlines, news coverage of police use of force]
+  - [mourtgos2019rhetoric, mourtgos2020trust, officers' trust in the public and proactivity]
+  - [mastracci2021emotional, mourtgos2021rapetraining, interviewing and supporting victims]
+  - [mourtgos2026alpr, mourtgos2026drones, evaluating new police technology]
+
+# ignore_words: words so common in this field that they say nothing about topic
+ignore_words: [police, policing, officers, officer, law, enforcement, agencies, agency, department,
+               departments, united, states, data, analysis, estimate, estimates, effect, effects, find,
+               finds, suggest, suggests, examine, examines, implications]

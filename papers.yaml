@@ -1,0 +1,1227 @@
+# Scott M. Mourtgos's papers, for the research map.
+#
+# Built Dec. 2026 from Google Scholar (the list of works), Crossref (titles, journals, authors) and
+# OpenAlex (abstracts). Years follow Google Scholar (the journal issue year). A preprint that later
+# came out in a journal is listed once, under the journal, with posted: set to the preprint's year.
+# Left out on purpose: the guest editorial, the corrigendum, the Applied Police Briefings summary of
+# the 2022 turnover paper, the Police Chief magazine and LSE blog pieces, and a 1961 Mineralogical
+# Magazine item that Google Scholar wrongly attached to the profile.
+#
+# name:   your name as it appears in author lists; it is shown in bold on the cards
+# title:  the page heading (optional)
+# intro:  one line under the heading (optional; **word** makes a word bold)
+#
+# Each paper:
+#   key       a short unique id, used in themes.yaml (e.g. mourtgos2022turnover)
+#   title     the full title (in quotes if it contains a colon)
+#   handle    optional: a short label shown when you point at the dot (for long titles)
+#   authors   a list of names
+#   year      a year, or a word such as "forthcoming"
+#   status    published (filled dot) or working (hollow dot); default published
+#   posted    optional, for a published paper: the year it first came out as a working paper. The
+#             timeline then shows that year too when you point at the paper
+#   venue     the journal or "Working paper"
+#   url       where the paper lives (a PDF, a journal page, SSRN, arXiv ...)
+#   summary   optional: one sentence shown on the card instead of the abstract
+#   abstract  the abstract; its words decide which papers are linked
+#   image     optional: a picture for the card, e.g. images/mourtgos2022turnover.png
+
+name: Scott M. Mourtgos
+title: "Scott M. Mourtgos: Research Map"
+intro: "Research on **policing and criminal justice policy**, in seven areas. Each dot is a paper; lines join papers on related topics. Point at a dot to see its links, click it for the abstract, or switch to the timeline."
+
+papers:
+
+  # --- False confessions and interrogation ------------------------------------------------------------
+  - key: mourtgos2026deceptive
+    title: "Do Deceptive Interrogation Bans Affect Case Resolution? Evidence from Juvenile Justice Reforms"
+    handle: Deceptive Interrogation Bans and Case Resolution
+    authors: [Scott M. Mourtgos, Ian T. Adams]
+    year: 2026
+    venue: "Crime & Delinquency"
+    url: https://doi.org/10.1177/00111287261480039
+    abstract: >
+      This study examines whether state laws restricting deceptive interrogation tactics with
+      juveniles reduce case resolution. Using NIBRS data from 2021 to 2024 and staggered adoption
+      across nine states, we estimate effects on arrest clearances and prosecution-declined
+      exceptional clearances for juvenile-involved serious offenses. Across Bayesian
+      difference-in-differences, state-specific Bayesian synthetic control models, placebo tests,
+      and robustness checks, arrest clearances do not decline after adoption within the study
+      period. Estimates are null to modestly positive, including within individual treated states.
+      Prosecution-declined clearances fall in treated states, but adult-offender placebo and
+      triple-difference analyses show this pattern is not juvenile-specific. The findings suggest
+      that juvenile deception restrictions do not impose a measurable system-level cost in case
+      resolution.
+
+  - key: mourtgos2026laboratory
+    title: "What Do Laboratory False Confession Paradigms Measure? A Calibration Meta-Analysis"
+    handle: What Laboratory False Confession Paradigms Measure
+    authors: [Scott M. Mourtgos, Ian T. Adams]
+    year: 2026
+    venue: Journal of Quantitative Criminology
+    url: https://doi.org/10.1007/s10940-026-09687-1
+    abstract: >
+      In the most widely used laboratory false confession paradigm, 37% of participants “confess,”
+      typically under procedures involving little more than an accusation. As a calibration
+      benchmark, that baseline rate would correspond to more than a quarter-million false
+      confessions annually in the United States under conservative assumptions, far above the
+      cumulative historical count of known false confession exonerations. We reanalyze 99
+      experimental conditions drawn from 41 studies using hierarchical Bayesian estimation, random
+      effects meta-analysis, publication-bias diagnostics, calibration simulations, dose–response
+      analysis, and statistical power calculations. The pooled false confession rate is 41%, with a
+      95% prediction interval spanning 3% to 93% (I² = 93%), a level of instability difficult to
+      reconcile with measurement of a stable psychological construct. Calibration simulations show
+      that the observed laboratory means are statistically compatible only with real-world
+      prevalence rates well above the range supported by available estimates. Interrogation tactics
+      account for less than 1% of the variation in confession rates; design features other than the
+      coercive manipulation account for most of the observed variation, with the no-tactic baseline
+      alone explaining 60% of the false evidence ploy rate. Power calculations help explain why
+      high-baseline paradigms are experimentally useful: they make relative tactic comparisons
+      feasible at ordinary laboratory sample sizes, but that same feature limits the field
+      relevance of the absolute magnitudes. These findings raise construct and ecological validity
+      concerns: dominant laboratory paradigms appear to capture low-stakes compliance more readily
+      than interrogation-induced false confession. Substantial caution is therefore warranted when
+      extrapolating experimental results to legal, policy, or forensic contexts.
+
+  - key: mourtgos2026recalibrating
+    title: "Recalibrating the Risk of False Confession Wrongful Convictions: Interrogation Tactics and Inverse Probability"
+    handle: Recalibrating False Confession Risk
+    authors: [Scott M. Mourtgos, Ian T. Adams]
+    year: 2026
+    posted: 2025
+    venue: Journal of Criminal Justice
+    url: https://doi.org/10.1016/j.jcrimjus.2026.102600
+    abstract: >
+      False confession wrongful convictions (FCWCs) are a serious failure of the criminal justice
+      system. Although scholars have identified interrogation tactics thought to elevate this risk,
+      existing research rarely estimates the population-level probability that legally permissible
+      methods will produce an FCWC. Instead, inference relies on outcome-selected case series and
+      laboratory diagnosticity ratios that ignore base rates and the far larger universe of
+      interrogations without false confessions. This article offers a methodological recalibration.
+      We formalize the outcome-selection problem and apply inverse probability logic to derive
+      posterior FCWC risk integrating base rates, sensitivity, and specificity. Using Monte Carlo
+      simulation, we synthesize available empirical evidence across a wide parameter space. Across
+      these specifications, median posterior estimates of the probability of a false confession
+      wrongful conviction associated with lawful interrogation tactics cluster near 1 %. We
+      conclude by introducing an Acceptability Curve that clarifies how normative judgments about
+      tolerable error shape policy conclusions.
+
+  - key: mourtgos2026reply
+    title: "Interrogation Duration and the Estimation of False Confession Wrongful Conviction Risk: A Reply to Smith and Colleagues"
+    handle: Interrogation Duration and False Confession Risk (reply)
+    authors: [Scott M. Mourtgos, Ian T. Adams]
+    year: 2026
+    venue: Journal of Criminal Justice
+    url: https://doi.org/10.1016/j.jcrimjus.2026.102747
+    abstract: >
+      Smith et al. (2026) independently reconstructed our inverse probability analysis of false
+      confession wrongful conviction (FCWC) risk and reproduced its results. Their replication
+      confirms the central point of our original article: the existing literature does not provide
+      reliable estimates of how often interrogation tactics occur in FCWC and non-FCWC cases and
+      therefore cannot identify the population risk associated with them. Smith et al. then pivot
+      to a different question, whether FCWC risk varies with interrogation duration, and report
+      risk of FCWC at approximately 10% at six hours and 25% at twelve hours. We examine whether
+      the available evidence supports those estimates. The duration likelihoods combine different
+      populations, outcomes, units of observation, and duration measures. At twelve hours, changing
+      only which false confession study is used to construct the likelihood moves the estimated
+      risk from 26.3% to 72.6%, while a comparison using both groups from the same study produces
+      an estimate of 4.0% and never reaches 10% at any evaluated duration. These results do not
+      establish that prolonged interrogations are safe. They show that the reported thresholds are
+      not stable estimates of population risk. Our findings may be unpopular in a field devoted to
+      preventing serious harm, but the importance of the outcome does not alter the underlying
+      statistical constraint. Bayes' theorem can update probabilities using evidence, but it cannot
+      supply the denominator that more than 45 years of false confession research never collected.
+
+  - key: mourtgos2026signal
+    title: "Seeing Confessions Clearly: Diagnosticity, Risk, and Signal Detection"
+    handle: Seeing Confessions Clearly
+    authors: [Scott M. Mourtgos, J. Pete Blair, Ian T. Adams]
+    year: 2026
+    status: working
+    venue: Working paper (CrimRxiv)
+    url: https://doi.org/10.21428/cb6ab371.6860517a
+    abstract: >
+      Diagnosticity, the ratio of the true confession rate to the false confession rate, is
+      commonly used to compare interrogation methods. We reconsider its suitability for that
+      purpose by examining whether it collapses discriminability and response criterion into a
+      single ratio. We applied a signal detection framework to published confession outcomes,
+      re-expressed true and false confession rates as d′ and criterion c, used posterior simulation
+      to assess uncertainty in condition rankings, and conducted Monte Carlo experiments to examine
+      finite-sample behavior. Diagnosticity and d′ produced substantively different rankings. In
+      the reanalyzed data, the condition ranked highest by diagnosticity ranked only third in
+      model-implied discriminability, whereas the Minimization condition showed the greatest
+      separation of guilty from innocent participants. The rankings differed in 87% of posterior
+      draws, indicating that the disagreement was not limited to the observed point estimates.
+      Simulations further showed that, with the small samples and low false confession rates common
+      in this literature, diagnosticity was strongly right-skewed, upwardly biased when defined,
+      and undefined in a meaningful share of samples. Diagnosticity is therefore best understood as
+      a likelihood ratio tied to a single operating point, not as a criterion-free measure of
+      interrogation performance or a posterior probability. It can favor methods that make guilty
+      and innocent suspects alike less likely to confess rather than methods that better separate
+      them. Confession research should report true and false confession rates alongside d′ and c,
+      and any translation into applied risk should state an explicit base rate.
+
+
+  # --- Victims and investigations ---------------------------------------------------------------------
+  - key: mastracci2021emotional
+    title: "The Ethics of Emotional Labor in Public Service: The Case of Children's Services Forensic Interviewers"
+    handle: Emotional Labor of Child Forensic Interviewers
+    authors: [Sharon H. Mastracci, Scott M. Mourtgos]
+    year: 2021
+    venue: "Human Service Organizations: Management, Leadership & Governance"
+    url: https://doi.org/10.1080/23303131.2021.1883787
+    abstract: >
+      The purpose of this paper is to reframe child forensic interviewing in terms of emotional
+      labor. Child forensic interviewing practice illustrates a public service function that
+      demands emotional labor yet fails to empower its workers with skills to preserve their
+      personal wellbeing. Under an ethic of care, public servants are not the means to
+      organizational ends. Failing to articulate emotional labor demands fosters occupational
+      stress and burnout. While many studies examine negative psychological outcomes from public
+      service work, few examine the impact on children’s services workers, and even fewer explore
+      emotional labor as a mechanism through which negative outcomes arise.
+
+  - key: mourtgos2021rapechapter
+    title: Improving Victim Retention and Police-Victim Interactions in Rape Investigations
+    handle: Victim Retention in Rape Investigations (chapter)
+    authors: [Scott M. Mourtgos, Ian T. Adams, Sharon H. Mastracci]
+    year: 2021
+    venue: "Book chapter, Interventions, Training, and Technologies for Improved Police Well-Being and Performance (IGI Global)"
+    url: https://doi.org/10.4018/978-1-7998-6820-0.ch004
+    abstract: >
+      The initial interaction between rape victims and police can affect how these cases progress
+      through the criminal justice system. In one US state capitol, the police agency determined
+      its initial response to rape victims was less effective than desired. Victim retention was
+      low, and officer written reports were found to endorse negative stereotypes about rape
+      victims. A four-hour training highlighting trauma-informed and victim-supportive police
+      response was developed and implemented, and all agency officers were trained (n=~600).
+      Compared to the six months before training, victim retention improved by 32% in the
+      post-training period. Written reports by officers also improved, showcasing victim-supportive
+      language and improving officers' focus on victim services. The increase in victim retention
+      is a positive outcome for a relatively short training intervention. This chapter concludes
+      that intensive, evidence-based training programs that connect victim trauma response to
+      police trauma response may significantly improve police response to rape victims during
+      initial contact.
+
+  - key: mourtgos2021rapetraining
+    title: "Improving Victim Engagement and Officer Response in Rape Investigations: A Longitudinal Assessment of a Brief Training"
+    handle: Training to Improve Rape Investigations
+    authors: [Scott M. Mourtgos, Ian T. Adams, Sharon H. Mastracci]
+    year: 2021
+    venue: Journal of Criminal Justice
+    url: https://doi.org/10.1016/j.jcrimjus.2021.101818
+    # abstract from Semantic Scholar (OpenAlex has none)
+    abstract: >
+      The initial interaction between rape victims and police officers affects how cases progress
+      through the criminal justice system. In one US state capitol, the police agency determined
+      its initial response to rape victims was sub-par. Victim engagement was low, and
+      officer-written reports often endorsed negative stereotypes about rape victims. A four-hour
+      training to enhance police response was developed and implemented. Within four months, all
+      sworn officers (n ~ 600) completed an in-person, four-hour training. We first test the
+      effects of training on the percentage of rape victims who stay engaged in the investigative
+      process following their initial contact with officers. We then use a machine-learning-based
+      text analysis of all written reports (77 pre-training, and 55 post-training cases) of initial
+      contacts between officers and victims. Compared to the six months before training, victim
+      engagement improved 32% in the post-training period. Written reports by officers also
+      improved, with increased victim-supportive language and improved focus on victim services.
+
+  - key: mourtgos2021sak
+    title: "Mandatory Sexual Assault Kit Testing Policies and Arrest Trends: A Natural Experiment"
+    handle: Mandatory Sexual Assault Kit Testing and Arrests
+    authors: [Scott M. Mourtgos, Ian T. Adams, Justin Nix, Tara N. Richards]
+    year: 2021
+    venue: Justice Evaluation Journal
+    url: https://doi.org/10.1080/24751979.2021.1881410
+    abstract: >
+      The present study employs a quasi-experimental design to evaluate the effects of a mandatory
+      sexual assault kit (SAK) testing policy on rape arrests in a large western US jurisdiction.
+      We use a Bayesian structural time-series model and monthly data on arrests for rape from 2010
+      through 2019. In the post-implementation period, we observed a downward trend in the arrest
+      rate for rape. Based on the results, the most conservative interpretation of our findings is
+      that the policy implementation did not affect rape arrest rates. While mandatory SAK testing
+      policies are often advocated for based on the belief that they will increase arrest rates for
+      sexual assault (among other proposed benefits), we add to growing empirical evidence that
+      policy interventions beyond mandatory SAK testing are needed to increase arrest rates for
+      sexual assault. Jurisdictions that currently use mandatory SAK testing policies are
+      encouraged to assess stakeholders’ experiences to proactively address resource allocation,
+      consider other policies that may increase accountability for sexual assault offenders, and
+      utilize victim service providers to support other measures of success with victims in
+      instances where no arrest is made.
+
+  - key: richards2021dv
+    title: "Comparing 911 and Emergency Hotline Calls for Domestic Violence in Seven Cities: What Happened When People Started Staying Home Due to COVID-19?"
+    handle: Domestic Violence Calls During COVID-19
+    authors: [Tara N. Richards, Justin Nix, Scott M. Mourtgos, Ian T. Adams]
+    year: 2021
+    venue: "Criminology & Public Policy"
+    url: https://doi.org/10.1111/1745-9133.12564
+    abstract: >
+      We examine changes in help-seeking for domestic violence (DV) in seven U.S. cities during the
+      COVID-19 pandemic. Using Bayesian structural time-series modeling with daily data to
+      construct a synthetic counterfactual, we test whether calls to police and/or emergency
+      hotlines varied in 2020 as people stayed home due to COVID-19. Across this sample, we
+      estimate there were approximately 1030 more calls to police and 1671 more calls to emergency
+      hotlines than would have occurred absent the pandemic. Interagency data sharing and analysis
+      holds great promise for better understanding localized trends in DV in real time.
+      Research-practitioner partnerships can help DV coordinated community response teams (CCRTs)
+      develop accessible and sustainable dashboards to visualize data and advance community
+      transparency. As calls for drastic changes in policing are realized, prioritization of finite
+      resources will become critical. Data-driven decision-making by CCRTs provides an opportunity
+      to work within resource constraints without compromising the safety of DV victims.
+
+
+  # --- Crime policy and evaluation --------------------------------------------------------------------
+  - key: boehme2026mac
+    title: "Return of the MAC, the Columbia Model: Full-Scale Crime Intervention and Public Perceptions of Police Presence"
+    handle: "Return of the MAC: The Columbia Model"
+    authors: [Hunter M. Boehme, Scott M. Mourtgos, Brandon Tregle, Marc Olson, Cannon Fulmer]
+    year: 2026
+    venue: "Criminology & Public Policy"
+    url: https://doi.org/10.1111/1745-9133.70037
+    abstract: >
+      In the summer of 2025, the Columbia (SC) Police Department (CPD) implemented a full‐scale
+      crime intervention in the Millwood Avenue Corridor (MAC), a historically high‐crime
+      neighborhood. The intervention consisted of random high‐visibility patrols on 10 high‐crime
+      streets during high‐crime times, increased LED lighting, increased code enforcement cases
+      (e.g., abated buildings) across the neighborhood, a distribution of 340 burglary prevention
+      door hangers to rental units, and coordinated drug enforcement activities. Using Bayesian
+      synthetic control methods, findings indicate significant decreases in total Part I crimes,
+      violent crimes, and property crimes during the intervention period, with no evidence of
+      displacement to nearby areas. Postintervention analyses indicated sustained residual
+      deterrence in robbery and burglary. In addition, pre‐ and postintervention surveys were
+      distributed to a random sample of residents within the MAC to assess perceptions of
+      legitimacy, visibility, and neighborhood crime problems. Some significant positive shifts in
+      perceptions of CPD from pre‐ to post‐intervention occurred, including perceptions that
+      individuals who commit burglary/theft would likely be arrested and that CPD's code
+      enforcement units were more visible during the intervention. The execution of several
+      evidence‐based crime reduction strategies in the target area resulted in decreased violent
+      and property crimes. Coupling multiple evidence‐based strategies targeting historically
+      high‐crime areas may reduce multiple crime types. Furthermore, these strategies not only
+      reduced crime but also enhanced certain residents’ perceptions of the police and the
+      neighborhood. This study highlights that several crime prevention strategies can be
+      implemented successfully, especially if systematically implemented and tracked, eliciting
+      higher perceptions of police and the neighborhood. Further, this study highlights the value
+      of collaborative crime prevention initiatives that require both intra‐ and interagency
+      coordination and partnerships. Agencies seeking to address crime problems in historically
+      high‐crime areas can model similar strategies around the Columbia model.
+
+  - key: mourtgos2026alpr
+    title: "Automated License Plate Readers, Vehicle Theft, and Clearance"
+    authors: [Scott M. Mourtgos, Ian T. Adams]
+    year: 2026
+    status: working
+    venue: Working paper (CrimRxiv)
+    url: https://doi.org/10.21428/cb6ab371.0dc24006
+    abstract: >
+      Do fixed automated license plate reader (ALPR) networks reduce motor vehicle theft or improve
+      case outcomes? We use the staggered deployment of fixed ALPRs supplied by Flock Safety across
+      216 U.S. law enforcement agencies and National Incident-Based Reporting System data from 2017
+      through 2023. A Sun-Abraham interaction-weighted event study accounts for heterogeneous
+      effects under staggered adoption. Motor vehicle theft fell 11.0 percent after deployment (95
+      percent CI [-17.3, -4.2]). MVT relative to the same agencies’ other property crime fell 5.2
+      percent ([-9.3, -0.9]), while the change in other property crime was not distinguishable from
+      zero (−6.1 percent [−12.2, +0.4]). MVT arrest clearance rose 15.9 percent ([+7.3, +25.0]),
+      although the increase began during the final three pre-deployment months, weakening causal
+      attribution to the cameras. Among recorded recoveries, the conditional median recovery lag
+      fell by about 0.28 days; measures covering all stolen vehicles show no aggregate improvement.
+      Fixed ALPR deployment is associated with lower theft and higher clearance, alongside a modest
+      reduction in recovery lag among recorded recoveries that does not extend to all stolen
+      vehicles.
+
+  - key: mourtgos2026drones
+    title: "Drones as First Responders and Police Response Time: Evidence From Two Randomized Controlled Trials"
+    handle: "Drones as First Responders: Two RCTs"
+    authors: [Scott M. Mourtgos, Eric Dlugolenski, Victor (Tony) Galladora, Kelly Robbins, Ian T. Adams, Jerry H. Ratcliffe]
+    year: 2026
+    status: working
+    venue: Working paper (CrimRxiv)
+    url: https://doi.org/10.21428/cb6ab371.97b3d85f
+    abstract: >
+      Drone as first responder (DFR) programs send drones to 911 calls ahead of, or instead of,
+      patrol officers, yet causal evidence of efficacy is lacking. We report two preregistered
+      randomized controlled trials of DFR. Philadelphia randomized 1,546 calls; Montgomery County
+      randomized 151 days. In Philadelphia, assignment to a drone response reduced
+      receipt-to-closure service time, the featured co-primary outcome under the preregistration’s
+      missing-data provision, by 14.5 minutes (16.6%). The preregistered travel-time estimate,
+      measurable for only a quarter of calls because responding officers rarely log arrivals, was
+      negative but inconclusive. Exploratory decomposition indicates that most of the total-time
+      difference accumulated before first dispatch. In Montgomery County, operating sites reduced
+      median first arrival by 1.33 minutes (10%) across all eligible calls, including those
+      receiving patrol-only response. On attended calls, drones arrived 4.6 minutes after call
+      receipt and reached the scene before patrol dispatch in 40.9% of linked calls. Patrol arrival
+      was also shorter across all in-catchment calls (−0.81 minutes), despite drones reaching only
+      6.5% of eligible calls. Among noneligible calls, the reduction was clearest for Priority 2
+      (−2.23 minutes); the overall estimate across priorities was smaller with more uncertainty
+      (−0.58 minutes). Effects persisted under intent-to-treat, remained confined to catchments,
+      and increased with deployment volume. Across the trials, DFR improved response, with patterns
+      consistent with direct response benefits and patrol workload relief, although staffing and
+      fleet capacity constrained benefits.
+
+  - key: mourtgos2026entropy
+    title: "Criminogenic Entropy: A Macro-Criminology"
+    authors: [Scott M. Mourtgos, Ian T. Adams]
+    year: 2026
+    status: working
+    venue: Working paper (CrimRxiv)
+    url: https://doi.org/10.21428/cb6ab371.f47b5bf8
+    abstract: >
+      Why did American crime rise from the 1960s to 1991, decline through the 2010s, spike in 2020,
+      and fall again? No single criminological theory explains this full trajectory. We argue that
+      national crime trends reflect changes in criminogenic entropy: the number of feasible
+      crime-producing configurations in a society. Drawing on statistical mechanics, information
+      theory, and social entropy theory, we formalize this concept and estimate it as a latent
+      factor using a Bayesian dynamic factor model. The model incorporates 15 indicators capturing
+      entropy-expanding forces (e.g., mobility, inequality, family disruption, substance use,
+      political polarization) and entropy-compressing forces (e.g., homeownership, voter turnout,
+      institutional trust, police presence, incarceration). Using U.S. time series data from
+      1970–2023, estimated loadings align with theoretical expectations. The resulting entropy
+      series peaks in the 1980s–90s and declines thereafter, closely tracking violent crime and
+      property crime. Consistent with the theory, entropy continues declining through 2020–2021
+      despite a sharp murder increase, indicating an exogenous shock to an otherwise compressing
+      system. Out-of-sample forecasts for 2024 fall within 95% prediction intervals, and scenario
+      projections through 2033 demonstrate the model’s utility for policy-relevant structural
+      monitoring. These findings support a macro-criminological framework in which crime trends
+      emerge from the joint configuration of multiple structural forces, not from any single cause.
+
+  - key: mourtgos2026pvalues
+    title: "Probabilities Over p-Values: A Decision Framework for Evidence-Based Policing"
+    authors: [Scott M. Mourtgos]
+    year: 2026
+    posted: 2025
+    venue: Justice Evaluation Journal
+    url: https://doi.org/10.1080/24751979.2026.2618794
+    abstract: >
+      Null-hypothesis significance testing (NHST) continues to dominate policing research, yet
+      binary p-value thresholds offer little guidance for decision-makers navigating operational,
+      fiscal, and political uncertainty. This paper introduces a decision-focused framework
+      designed to help police agencies make practical, risk-informed choices based on the
+      probability that an intervention meets defined effectiveness or cost thresholds. Rather than
+      ask whether a result is statistically significant, the framework focuses on whether the
+      evidence is strong enough to justify proceeding, adjusting, stalling, or scrapping (PASS) a
+      policy or program. It involves three steps: estimating effects that matter to the agency,
+      linking those effects to expected utility, and applying transparent decision thresholds. To
+      demonstrate its application, the paper examines three examples: a synthetic use-of-force
+      training study, a synthetic hot-spots patrol experiment, and a real-world victim-engagement
+      initiative. Across cases, the framework produces actionable guidance that augments
+      conventional statistical output and supports probability-informed decisions that reflect the
+      realities of contemporary police leadership. The paper closes with suggestions for how
+      researchers and analysts can better communicate probabilistic results. By grounding decisions
+      in transparent risk assessments rather than implicit reliance on fixed thresholds, this
+      approach makes statistical evidence more useful, credible, and actionable in advancing
+      evidence-based policing.
+
+  - key: boehme2025decrim
+    title: "The Unintended Consequences of State-Level Drug Decriminalization Laws: Implications for Arrest and Crime Rates"
+    handle: "Drug Decriminalization, Arrests and Crime"
+    authors: [Hunter M. Boehme, Scott M. Mourtgos, Sohee Jung, Ian T. Adams, Justin Nix]
+    year: 2025
+    status: working
+    venue: Working paper (CrimRxiv)
+    url: https://doi.org/10.21428/cb6ab371.396c1be3
+    abstract: >
+      On February 1, 2021, Oregon passed “Measure 110,” which decriminalized the possession of
+      small amounts of many illicit narcotics. On February 25, 2021, in State V. Blake (“Blake”),
+      the Washington State Supreme Court declared the state’s simple possession of controlled
+      substances law unconstitutional, and previous related convictions were now invalid. This
+      study executes a quasi-experimental design to examine the impact of Oregon’s and Washington
+      states’ shifts to drug decriminalization on serious violent and property crime and arrests.
+      Using 23 NIBRS compliant control states, we estimate a series of canonical two-way fixed
+      effects difference-in-differences models. At the state level, Oregon and Washington
+      experienced significant increases in most serious violent and property crime. City-level
+      analyses largely align when examining Portland and Seattle against 72 large control
+      metropolises. We also found evidence that these state-level increases in crime rates were
+      largely driven by Portland and Seattle, indicating a concentration of harm within large
+      metropolises. Unlike crime rates, arrest rates showed more nuance. Using synthetic control
+      methods, the results of the main analyses were largely confirmed. State-level changes in drug
+      policy may affect arrest and crime trends within those states. Locales contemplating similar
+      policies should consider the potential impact on public safety before adoption.
+
+  - key: mourtgos2025dronesprereg
+    title: An Evaluation of Drones as First Responders in U.S. Policing
+    handle: Drones as First Responders (pre-registration)
+    authors: [Scott M. Mourtgos, Eric Dlugolenski, Ian T. Adams, Jerry H. Ratcliffe]
+    year: 2025
+    status: working
+    venue: Pre-registration (OSF)
+    url: https://doi.org/10.17605/osf.io/dba3e
+    # the OSF pre-registration of the trials in mourtgos2026drones; registered 2025-10-02, made
+    # public 2026-06-01 (OpenAlex dates it 2026). Not on Google Scholar. Abstract from OpenAlex/OSF.
+    abstract: >
+      The primary focus of this study is to evaluate the efficacy and utility of drones as first
+      responder (DFR) programs in American policing. While drones are not an emergent technology,
+      research and development surrounding DFR programs remain in their early infancy. As a result,
+      police executives, policymakers, and community stakeholders are forced to make decisions
+      regarding adoption and deployment in the absence of an evidence base. This study seeks to
+      provide the first rigorous evaluation of DFR programs to inform policy and future studies.
+      Randomized-controlled trials (RCTs) will be carried out in two “large” (>500 police officers
+      per the Bureau of Justice Statistics classification scheme), yet unique, law enforcement
+      settings. The first agency is the fourth largest major metropolitan police department in the
+      U.S., the Philadelphia Police Department (PPD) in Pennsylvania, and the second agency is the
+      Montgomery County Police Department (MCPD) in Maryland. The pre-registered hypotheses
+      correspond with two primary research questions: (1) Do DFR deployments reduce average response
+      times compared to patrol officer response times for police calls for service, and (2) do DFRs
+      indirectly reduce response times for calls without a drone response by alleviating patrol
+      officers’ workload?
+
+  - key: tregle2025hotspots
+    title: "Burning Questions: Investigating Officer Support for Hot Spots Policing"
+    handle: Officer Support for Hot Spots Policing
+    authors: [Brandon Tregle, Scott M. Mourtgos]
+    year: 2025
+    venue: Police Practice and Research
+    url: https://doi.org/10.1080/15614263.2024.2435044
+    abstract: >
+      This study examines patrol officers’ perceptions of a newly implemented hot spots policing
+      strategy within the Salt Lake City Police Department (SLCPD). Extensive research has shown
+      that violent crime is disproportionately concentrated in very small geographic locations. Hot
+      spots policing leverages this phenomenon by focusing police resources in these small,
+      high-crime areas. While the effectiveness of hot spots policing in reducing crime is
+      well-documented, the perspectives of frontline officers responsible for its implementation
+      remain under-explored. Understanding officers’ attitudes during implementation is important,
+      as buy-in may ultimately influence the success of policing strategies. This study addresses
+      this gap by identifying three key factors influencing officer support for the strategy.
+      Findings revealed that direct observations of crime reduction positively impacted officer
+      support for hot spots policing. Concerns about officer safety and workload had negative
+      influence. Interestingly, higher perceptions of command involvement were also associated with
+      decreased support, which suggested that there was potential resistance at implementation.
+      These findings highlight the importance of addressing officer concerns by reallocating
+      resources, training, and enhanced engagement. By promoting a supportive environment and
+      sharing positive outcomes, police executives can improve the consistency and effectiveness of
+      hot spots policing.
+
+  - key: mourtgos2020prosecutorial
+    title: "The Effect of Prosecutorial Actions on Deterrence: A County-Level Analysis"
+    handle: Prosecutorial Actions and Deterrence
+    authors: [Scott M. Mourtgos, Ian T. Adams]
+    year: 2020
+    venue: Criminal Justice Policy Review
+    url: https://doi.org/10.1177/0887403419829201
+    abstract: >
+      In the current study, we examine prosecutorial decisions that affect the certainty, celerity,
+      and severity of punishment at the county level in the state of Florida. Leveraging a unique
+      data set, we investigate the effect of the rate at which prosecuting agencies within each
+      county filed formal charges against offenders (certainty), the swiftness of criminal case
+      resolution (celerity), and the rate at which cases were pled to less severe punishments
+      (severity). We test for the effect of those covariates on aggregate county-level crime rates
+      over a 5-year period. We find that prosecutors’ effect on the certainty and celerity of
+      punishment was associated with lower levels of crime, whereas their effect on the severity of
+      punishment was not. Together, these findings highlight the role of the prosecutor in shaping
+      the general deterrent environment within a county.
+
+
+  # --- Police workforce and de-policing ---------------------------------------------------------------
+  - key: boehme2026shortages
+    title: "Police Staffing Shortages, Public Awareness, and Policy Preferences"
+    authors: [Hunter M. Boehme, Joshua McCrain, Scott M. Mourtgos, Brandon Tregle]
+    year: 2026
+    posted: 2025
+    venue: Journal of Criminal Justice
+    url: https://doi.org/10.1016/j.jcrimjus.2026.102599
+    abstract: >
+      Since the summer of 2020, police agencies across the United States have continued to
+      experience police staffing shortages. The consequences of understaffed police agencies are
+      well studied, but little is known about whether the public is aware of the staffing problem
+      and its consequences for public safety and police behavior. This study presents a
+      pre-registered factorial survey experiment to 3105 US adults, varying the information
+      respondents see on the consequences of staffing shortages (e.g., public safety, police
+      behavior) and the messenger of this information (e.g., police chief, mayor). Respondents are
+      then asked about their levels of concern about police staffing, the downstream consequences
+      of staffing shortages on crime and public safety, and their willingness to pay more taxes to
+      resolve the issue. We find a strong effect of the informational treatments on the public's
+      concern about understaffed police departments and their willingness to pay more taxes, with
+      surprisingly little effect heterogeneity by respondent race and partisanship. Despite
+      well-documented polarized views toward contemporary policing among Americans, we find strong
+      support across partisan and racial dimensions for resolving police staffing shortages. Our
+      findings suggest that voters understand the link between short-staffed police departments and
+      the consequences for public safety, and are even willing to pay more taxes in response. As
+      public opinion is the primary heuristic elected policymakers rely on for forming policy
+      agendas, these results indicate a real opportunity for policy action and proposals. Relevant
+      stakeholders are likely to benefit from being clear about the consequences of understaffing
+      on public safety.
+
+  - key: somers2026thick
+    title: "Through Thick and Thin: Comparing Traditional Qualitative Analysis and Natural Language Processing Techniques Using Narrative Data from Police Officers"
+    handle: "Through Thick and Thin: Qualitative Coding vs. NLP"
+    authors: [Logan J. Somers, Natalie Todak, Scott M. Mourtgos, Ian T. Adams]
+    year: 2026
+    venue: Justice Quarterly
+    url: https://doi.org/10.1080/07418825.2025.2564394
+    # abstract is the Applied Police Briefings summary of this study (the journal abstract is not in OpenAlex)
+    abstract: >
+      This study compared traditional (human-coded) qualitative analysis and (machine-coded)
+      natural language processing (NLP) techniques on the same open-ended survey responses from
+      police officers. Both strategies uncovered similar broad themes, but the traditional approach
+      revealed more depth and nuance, including an additional category of themes. Therefore,
+      NLP-basedapproaches cannot currently replace traditional qualitative analysis when depth and
+      contextual richness are sought. The NLP analysis provided time savings and could detect
+      whether survey items (e.g., officer ethnicity) were linked to certain themes. When rapid,
+      high-level theme identification is the goal, or when analyzing large volumes of text data,
+      NLP tools are efficient and reproducible options. The two coding approaches can potentially
+      complement each other within the same study. For instance, NLP can identify broad patterns
+      early in a project to guide deeper, subsequent traditional analysis.
+
+  - key: adams2024face
+    title: "If the Face Fits: Predicting Future Promotions from Police Cadets' Facial Traits"
+    handle: If the Face Fits
+    authors: [Ian T. Adams, Scott M. Mourtgos, Christopher A. Simon, Nicholas P. Lovrich]
+    year: 2024
+    venue: Journal of Experimental Criminology
+    url: https://doi.org/10.1007/s11292-023-09554-0
+    abstract: >
+      To evaluate the relationship between police cadets’ facial traits and their subsequent
+      promotional success. Using archival police academy photographs, we use a two-phase experiment
+      to evaluate the impact of facial traits on future promotional success. First, respondents (n
+      = 507) view randomly selected photographs of cadets (observations = 15,669) and evaluate them
+      for facial traits and perceived leadership ability. Second, respondents are presented with
+      random dyads of differentially promoted recruits, and choose one based on the highest
+      perceived leadership ability. We compare those leadership evaluations to the subsequent
+      promotional success of the cadets featured in the photographs (observations = 5739). We
+      employ Bayesian multilevel modeling throughout both phases. Facial traits are the primary
+      driver of subject perceptions of leadership ability, and those perceptions successfully
+      predict promotional success later in the cadets’ careers. When selecting for leadership
+      potential based on police cadet photographs, respondents predict correct promotional choices
+      at levels well above chance as measured by an AUC score of.70. Further, respondents’
+      evaluations successfully discriminate both between no promotion and lieutenant promotion, and
+      sergeant versus lieutenant promotions. Promoting the most capable police officers is a
+      critical feature of public service. Our findings cast a degree of doubt on the purportedly
+      meritocratic foundations of police promotion and selection. Extra-legal information, such as
+      facial features, predicts later promotional success.
+
+  - key: boehme2024lapd
+    title: "The Effect of Formal De-Policing on Police Traffic Stop Behavior and Crime: Early Evidence from LAPD's Policy to Restrict Discretionary Traffic Stops"
+    handle: "LAPD's Limits on Discretionary Traffic Stops"
+    authors: [Hunter M. Boehme, Scott M. Mourtgos]
+    year: 2024
+    venue: "Criminology & Public Policy"
+    url: https://doi.org/10.1111/1745-9133.12673
+    abstract: >
+      On March 1, 2022, correspondence from the Los Angeles Police Department (LAPD) headquarters
+      stated that officers can no longer use minor infractions (e.g., equipment violations) as a
+      pretextual reason to further investigate drivers for criminal behavior. If LAPD officers are
+      to execute a discretionary stop, they must activate their body‐worn cameras and reasonably
+      articulate to the civilian why they are being investigated. The intent is to reduce
+      racial/ethnic disparities in stops and build trust of the police within the community.
+      Critics of the policy argue that elevated crime rates will result due to the crime
+      suppression effect of such stops. This study examines racial differences in stops before and
+      after the policy change, as well as whether Part 1 violent and property crimes increased.
+      Descriptive findings show that while the counts of stops, arrests, and contraband seizures
+      during stops decreased, the percentage of non‐White civilians stopped decreased only
+      minimally following the intervention. Results from using Bayesian synthetic control methods
+      indicate an increase in both violent and property crimes post‐intervention compared with the
+      synthetic counterfactual. The increase in violent crimes has a low probability of being
+      different from the counterfactual, whereas the increase in property crimes has a high
+      probability, suggesting that the intervention led to a real change in property crimes
+      compared with what would have been expected under the counterfactual. This study provides
+      preliminary evidence that emerging policies intended to restrict discretionary stops may not
+      have the intended effect on racial disparities in police traffic stops. Instead, agencies
+      passing similar policies may expect to see the potential unintended consequence of a spike in
+      jurisdictional property crimes. We argue that such types of stops across a jurisdiction may
+      have a general deterrent effect on more common and calculative crimes such as property
+      crimes. To combat violent crimes, agencies should consider focusing discretionary stops in
+      known hot spots. Further, our findings offer implications for research on the effects of
+      de‐policing on crime. Police agencies should monitor potential unintended impacts of these
+      policies if enacted and be prepared to deal with such consequences.
+
+  - key: mourtgos2024staffing
+    title: Staffing Levels Are the Most Important Factor Influencing Police Response Times
+    handle: Staffing Levels and Police Response Times
+    authors: [Scott M. Mourtgos, Ian T. Adams, Justin Nix]
+    year: 2024
+    venue: "Policing: A Journal of Policy and Practice"
+    url: https://doi.org/10.1093/police/paae002
+    abstract: >
+      We examine the factors influencing police response times, with a particular focus on staffing
+      levels, calls for service (CFS), and proactive police work. We estimate Bayesian Holt-Winters
+      state-space models for each CFS priority level. Using a novel dataset that combines data from
+      the Salt Lake City Police Department's staffing and Computer-Aided Dispatch (CAD) systems at
+      the daily level over seven years, we estimate the effects that staffing, overtime, call
+      volume, and the level of proactive work (e.g., traffic stops, pedestrian stops, business
+      checks) have on police response times. Our findings indicate that the impact of staffing on
+      response times is significantly greater than that of other independent variables in the
+      models. Furthermore, improvements in response times for higher-priority (i.e., more serious)
+      CFS have a lower elasticity response to increases in staffing levels. As police agencies face
+      increasingly complex challenges, the empirical evidence presented herein serves as a
+      cornerstone for making informed decisions in the intricate balancing act of resources,
+      officer well-being, and public safety priorities.
+
+  - key: nix2024pullback
+    title: "When Police Pull Back: Neighborhood-Level Effects of De-Policing on Violent and Property Crime, a Research Note"
+    handle: When Police Pull Back
+    authors: [Justin Nix, Jessica Huff, Scott E. Wolfe, David C. Pyrooz, Scott M. Mourtgos]
+    year: 2024
+    posted: 2023
+    venue: Criminology
+    url: https://doi.org/10.1111/1745-9125.12363
+    abstract: >
+      Many U.S. cities witnessed both de‐policing and increased crime in 2020, yet whether the
+      former contributed to the latter remains unclear. Indeed, much of what is known about the
+      effects of proactive policing on crime comes from studies that evaluated highly focused
+      interventions atypical of day‐to‐day policing, used cities as the unit of analysis, or could
+      not rule out endogeneity. This study addresses each of these issues, thereby advancing the
+      evidence base concerning the effects of policing on crime. Leveraging two exogenous shocks
+      presented by the onset of the coronavirus 2019 (COVID‐19) pandemic and social unrest after
+      the murder of George Floyd, we evaluated the effects of sudden and sustained reductions in
+      high‐discretion policing on crime at the neighborhood level in Denver, Colorado. Multilevel
+      models accounting for trends in prior police activity, neighborhood structure, seasonality,
+      and population mobility revealed mixed results. On the one hand, large‐scale reductions in
+      stops and drug‐related arrests were associated with significant increases in violent and
+      property crimes, respectively. On the other hand, fewer disorder arrests did not affect
+      crime. These results were not universal across neighborhoods. We discuss the implications of
+      these findings in light of debates concerning the appropriate role of policing in the 21st
+      century.
+
+  - key: adams2023turnover
+    title: Turnover in Large US Policing Agencies Following the George Floyd Protests
+    handle: Turnover in Large US Police Agencies
+    authors: [Ian T. Adams, Scott M. Mourtgos, Justin Nix]
+    year: 2023
+    venue: Journal of Criminal Justice
+    url: https://doi.org/10.1016/j.jcrimjus.2023.102105
+    abstract: >
+      We examine whether police resignations and retirements significantly changed in the two years
+      following public backlash related to the police murder of George Floyd. We employ Bayesian
+      Structural Time Series to compare observed trends in each agency to synthetic counterfactuals
+      using monthly staffing data from fourteen large municipal policing and sheriffs' agencies in
+      the US. In the two years since the Floyd protests began, large metropolitan agencies have
+      experienced significant increases in resignations, retirements, or both. One agency was
+      unaffected, two saw small improvements, and eleven saw between 2.2% and 16% excess loss of
+      sworn full-time personnel when compared to the synthetic counterfactual. These results
+      reaffirm the importance of understanding how agency operational and personnel patterns have
+      shifted since the summer of 2020.
+
+  - key: mourtgos2023proactivity
+    title: Police Proactivity in an Era of Pandemic and Protest
+    authors: [Scott M. Mourtgos, Ian T. Adams]
+    year: 2023
+    venue: "Book chapter, Crime and Social Control in Pandemic Times (Sociology of Crime, Law and Deviance 28)"
+    url: https://doi.org/10.1108/s1521-613620230000028014
+    abstract: >
+      We investigate the impact of overlapping crises of COVID-19 and the George Floyd protests on
+      one major US police department, focusing on staffing and officer proactivity. The study
+      investigates the impact of the two crises on operational capacity. Using Bayesian interrupted
+      time-series analysis, the authors investigate if officer proactivity levels were adversely
+      impacted in the short and long terms. A statewide stay-at-home order (SAHO) was associated
+      with a sharp decline in proactive contacts, but that effect dissipated quickly. However, the
+      Floyd protests were associated with a sharp decline in proactivity, which persisted
+      throughout the study period.Originality/Value – The findings of this study contribute to
+      ongoing research agendas that seek to understand the impact of dual, overlapping crises on US
+      police departments and the communities they serve. The authors demonstrate a methodological
+      approach capable of disentangling both crises’ effects on police activity levels.
+
+  - key: sierraarevalo2023waroncops
+    title: "The “War on Cops,” Retaliatory Violence, and the Murder of George Floyd"
+    authors: [Michael Sierra-Arévalo, Justin Nix, Scott M. Mourtgos]
+    year: 2023
+    venue: Criminology
+    url: https://doi.org/10.1111/1745-9125.12334
+    abstract: >
+      The police murder of George Floyd sparked nationwide protests in the summer of 2020 and
+      revived claims that public outcry over such high‐profile police killings perpetuated a
+      violent “war on cops.” Using data collected by the Gun Violence Archive (GVA) on firearm
+      assaults of U.S. police officers, we use Bayesian structural time series (BSTS) modeling to
+      empirically assess if and how patterns of firearm assault on police officers in the United
+      States were influenced by the police murder of George Floyd. Our analysis finds that the
+      murder of George Floyd was associated with a 3‐week spike in firearm assaults on police,
+      after which the trend in firearms assaults dropped to levels only slightly above that which
+      were predicted by pre‐Floyd data. We discuss potential explanations for these findings and
+      consider their relevance to the contemporary discussion of a “war on cops,” violence, and
+      officer safety.
+
+  - key: mourtgos2022turnover
+    title: "Elevated Police Turnover Following the Summer of George Floyd Protests: A Synthetic Control Study"
+    handle: Police Turnover After the George Floyd Protests
+    authors: [Scott M. Mourtgos, Ian T. Adams, Justin Nix]
+    year: 2022
+    venue: "Criminology & Public Policy"
+    url: https://doi.org/10.1111/1745-9133.12556
+    abstract: >
+      Several of the largest U.S. police departments reported a sharp increase in officer
+      resignations following massive public protests directed at policing in the summer of 2020.
+      Yet, to date, no study has rigorously assessed the impact of the George Floyd protests on
+      police resignations. We fill this void using 60 months of employment data from a large police
+      department in the western United States. Bayesian structural time‐series modeling shows that
+      voluntary resignations increased by 279% relative to the synthetic control, and the model
+      predicts that resignations will continue at an elevated level. However, retirements and
+      involuntary separations were not significantly affected during the study period. A retention
+      crisis may diminish police departments’ operational capacity to carry out their expected
+      responsibilities. Criminal justice stakeholders must be prepared to confront workforce
+      decline and increased voluntary turnover. Proactive efforts to improve organizational justice
+      for sworn personnel can moderate officer perceptions of public hostility.
+
+  - key: mourtgos2021covid
+    title: "COVID-19 Vaccine Program Eliminates Law Enforcement Workforce Infections: A Bayesian Structural Time Series Analysis"
+    handle: COVID-19 Vaccines and Police Workforce Infections
+    authors: [Scott M. Mourtgos, Ian T. Adams]
+    year: 2021
+    venue: Police Practice and Research
+    url: https://doi.org/10.1080/15614263.2021.1894937
+    abstract: >
+      COVID-19 has created tremendous operational difficulties for law enforcement agencies, with
+      substantial portions of their staff quarantined for either exposure or infection. With the
+      rollout of a vaccine beginning in early 2021, there is hoped for relief on the horizon.
+      However, to date, no study has reported the vaccine’s effect on infection rates within the
+      law enforcement workforce. We address that gap with a report on a single large agency’s
+      experience, using data on officer positivity rates gathered over 341 days. During the
+      immunization period, employees accepted vaccination at over 70% uptake. Results show the
+      vaccine eliminated new cases of COVID-19 among the agency’s nearly 700 employees within
+      weeks. As other agencies consider their vaccination programs, they should consider
+      communicating early and often about the impact of the pandemic on operations and the efficacy
+      of vaccination, including the results reported here.
+
+  - key: mourtgos2019rhetoric
+    title: "The Rhetoric of De-Policing: Evaluating Open-Ended Survey Responses from Police Officers with Machine Learning-Based Structural Topic Modeling"
+    handle: The Rhetoric of De-Policing
+    authors: [Scott M. Mourtgos, Ian T. Adams]
+    year: 2019
+    venue: Journal of Criminal Justice
+    url: https://doi.org/10.1016/j.jcrimjus.2019.101627
+    # abstract from the publications page of your homepage (OpenAlex has none)
+    abstract: >
+      The study extracts latent topic models from open-ended survey responses and tests the
+      relationship between the resulting models and police officers' motivation to engage in
+      proactive policing. Using structural topic modeling, a type of unsupervised machine
+      learning-based text analysis, the study demonstrates how researchers can gain additional
+      insight into police attitudes. The analysis establishes topics of Professionalism and
+      Distortion as significant predictors of proactivity sentiments, while Naivety has no
+      significant association.
+
+  - key: mourtgos2018arrest
+    title: "The Consequences of Restricting Police Arrest Authority: Less Deterrence and More Crime"
+    handle: Restricting Police Arrest Authority
+    authors: [Scott M. Mourtgos, Richard A. Wise, Thomas V. Petros]
+    year: 2018
+    venue: "Policing: An International Journal"
+    url: https://doi.org/10.1108/PIJPSM-11-2016-0165
+    abstract: >
+      Past research indicates that increasing police arrests deters crime. However, little research
+      exists on how restricting police arrests affects crime. The purpose of this paper is to test
+      whether restrictions on police authority to arrest affects deterrence and crime rates. The
+      data consisted of crime statistics for 105 criminal suspects from a medium-sized police
+      department in the western USA. A 2×4 mixed analysis of variance compared the suspects’
+      criminal activity for a four-month period before and after the arrest restrictions were
+      imposed to ascertain how they affected deterrence and crime rates. The restrictions on police
+      arrests significantly increased the crime rate. Moreover, the crime rate increased the longer
+      the restrictions on police arrest authority were in effect. In sum, the present study
+      provides empirical support for the hypothesis that restrictions on police arrest authority
+      decrease deterrence and increase the crime rate. The present study suggests that restrictions
+      on police arrest authority decreases deterrence and may significantly increase the crime
+      rate. The restrictions may also have deleterious effects on police departments. Several
+      states have recently imposed restrictions on police authority to arrest, and many other
+      states are considering implementing such restrictions. Policy makers should carefully
+      consider the results of the present study before implementing these policies. The study fills
+      a void in the crime literature by demonstrating that restrictions on police authority to
+      arrest can decrease deterrence and increase the crime rate.
+
+
+  # --- Oversight, trust and accountability ------------------------------------------------------------
+  - key: fabila2026indecent
+    title: "Indecent Exposure? Conduct Unbecoming and the Reputational Logic of Police Discipline"
+    handle: "Indecent Exposure? Police Discipline"
+    authors: [Alexis R. Fabila, Paige E. Vaughn, Scott M. Mourtgos, Ian T. Adams]
+    year: 2026
+    status: working
+    venue: Working paper (CrimRxiv)
+    url: https://doi.org/10.21428/cb6ab371.d1568fff
+    abstract: >
+      Examine how police executives apply conduct unbecoming standards to lawful, off-duty sexual
+      conduct. In a pre-registered, forced-choice conjoint experiment, 313 U.S. police executives
+      (chiefs and sheriffs) completed 1,294 paired comparisons of hypothetical officer profiles
+      varying randomly on conduct features (explicitness, compensation, media attention, complaint
+      source) and officer characteristics (gender, race, age, tenure). Average marginal component
+      effects estimated each attribute's influence on disciplinary judgments. Relative to
+      suggestive content, explicit sexual content increased selection for more severe discipline by
+      53.2 percentage points, while paid content and agency-linked media coverage increased
+      selection by 16.0 and 15.1 points. Officer gender and age were non-significant. Contrary to
+      expectations, non-White officers were selected modestly less often for discipline. Executives
+      apply this standard through a reputational logic centered on the conduct, not the officer.
+      Whether it governs other forms of discretionary discipline remains open.
+
+  - key: robinson2026bwc
+    title: Body-Worn Camera-Based Investigations and Public Judgment
+    authors: [Chandler G. Robinson, Joshua McCrain, Scott M. Mourtgos, Ian T. Adams]
+    year: 2026
+    status: working
+    venue: Working paper (CrimRxiv)
+    url: https://doi.org/10.21428/cb6ab371.f4644ddc
+    abstract: >
+      Debates over police accountability have intensified in recent years, yet progress on specific
+      reforms often remains uneven amid partisan division. Body-worn cameras (BWCs) are a notable
+      exception, maintaining high public support despite polarized attitudes toward policing. This
+      study examines how public evaluations of BWCs depend on the outcomes of BWC-informed
+      investigations rather than procedural use alone. Using a pre-registered, nationally
+      representative survey experiment of over 3,000 respondents, we vary whether BWC footage
+      exonerates or implicates an officer and whether disciplinary action follows. Exposure to any
+      BWC-based investigation increases support for requiring cameras and perceptions of police
+      transparency relative to a control condition. While baseline attitudes differ by party,
+      treatment effects show little systematic partisan variation, with political independents most
+      willing to change their attitudes. In contrast, substantial racial heterogeneity emerges, as
+      Black and Latino respondents begin with lower baseline support but respond more strongly to
+      BWC outcome information. These findings suggest that BWCs function as a cross-cutting reform
+      whose legitimacy benefits stem from credible signals of review and accountability rather than
+      shared motivations across groups.
+
+  - key: adams2025topdown
+    title: "Police Reform from the Top Down: Experimental Evidence on Police Executive Support for Civilian Oversight"
+    handle: Police Reform from the Top Down
+    authors: [Ian T. Adams, Joshua McCrain, Daniel S. Schiff, Kaylyn Jackson Schiff, Scott M. Mourtgos]
+    year: 2025
+    posted: 2022
+    venue: Journal of Policy Analysis and Management
+    url: https://doi.org/10.1002/pam.22620
+    abstract: >
+      The accountability of police to the public is imperative for a functioning democracy. The
+      opinions of police executives—pivotal actors for implementing oversight policies—are an
+      understudied, critical component of successful reform efforts. We use a pre‐registered survey
+      experiment administered to all U.S. municipal police chiefs and county sheriffs to assess
+      whether police executives’ attitudes towards civilian oversight are responsive to 1)
+      state‐level public opinion (drawing on an original n = 16,840 survey) and 2) prior adoption
+      of civilian review boards in large agencies. Results from over 1,300 police executives reveal
+      that law enforcement leaders are responsive to elite peer adoption but much less to public
+      opinion, despite overwhelming public support. Compared to appointed municipal police chiefs,
+      elected sheriffs are less likely to support any civilian oversight. Our findings hold
+      implications for reformers: we find that existing civilian oversight regimes are largely
+      popular, and that it is possible to move police executive opinion towards support for
+      civilian oversight.
+
+  - key: schiff2025ai
+    title: "Institutional Factors Driving Citizen Perceptions of AI in Government: Evidence from a Survey Experiment on Policing"
+    handle: Citizen Perceptions of AI in Policing
+    authors: [Kaylyn Jackson Schiff, Daniel S. Schiff, Ian T. Adams, Joshua McCrain, Scott M. Mourtgos]
+    year: 2025
+    venue: Public Administration Review
+    url: https://doi.org/10.1111/puar.13754
+    abstract: >
+      Law enforcement agencies are increasingly adopting artificial intelligence (AI)‐powered
+      tools. While prior work emphasizes the technological features driving public opinion, we
+      investigate how public trust and support for AI in government vary with the institutional
+      context. We administer a pre‐registered survey experiment to 4200 respondents about AI use
+      cases in policing to measure responsiveness to three key institutional factors: bureaucratic
+      proximity (i.e., local sheriff versus national Federal Bureau of Investigation), algorithmic
+      targets (i.e., public targets via predictive policing versus detecting officer misconduct
+      through automated case review), and agency capacity (i.e., necessary resources and
+      expertise). We find that the public clearly prefers local over national law enforcement use
+      of AI, while reactions to different algorithmic targets are more limited and politicized.
+      However, we find no responsiveness to agency capacity or lack thereof. The findings suggest
+      the need for greater scholarly, practitioner, and public attention to organizational, not
+      only technical, prerequisites for successful government implementation of AI.
+
+  - key: schiff2025oversight
+    title: "Does Civilian Oversight Impact Police Legitimacy?"
+    authors: [Kaylyn Jackson Schiff, Daniel S. Schiff, Bryant J. Moy, Joshua McCrain, Scott M. Mourtgos, Ian T. Adams]
+    year: 2025
+    venue: PNAS Nexus
+    url: https://doi.org/10.1093/pnasnexus/pgaf267
+    abstract: >
+      Does the implementation of external oversight in policing improve public perceptions of
+      police legitimacy? Civilian review boards (CRBs) are frequently promoted as mechanisms to
+      enhance the legitimacy of police agencies by providing independent oversight. Despite public
+      support for CRBs, their adoption and effectiveness remain limited, raising concerns about
+      their actual impact on procedural fairness and police legitimacy. This study assesses the
+      role of CRBs in shaping public perceptions by examining various decision-making scenarios
+      involving police chiefs and CRBs. Using a survey experiment fielded to 2,503 respondents, we
+      investigate whether CRBs enhance legitimacy when they either coincide with or conflict with
+      police chiefs' determinations in cases of officer misconduct. Our findings suggest that while
+      CRBs may enhance perceptions of procedural fairness for some, particularly those with
+      negative views of police, their involvement does not generally increase legitimacy. In fact,
+      when CRBs conflict with police chiefs, they may diminish public trust in both policing and
+      civilian oversight and further entrench politically polarized attitudes towards policing.
+      These results provide empirical evidence to support concerns that CRBs might not fulfill
+      their intended role in enhancing police legitimacy, especially in cases of institutional
+      disagreement.
+
+  - key: wise2025trust
+    title: "Police–Public Trust: Toward a More Complete Perspective"
+    authors: [Richard A. Wise, Roger C. Mayer, Scott M. Mourtgos]
+    year: 2025
+    venue: "Behavioral Science & Policy"
+    url: https://doi.org/10.1177/23794607251384491
+    abstract: >
+      Most discussion of the police–public relationship focuses on the public’s lack of trust in
+      police. Our research suggests that police trust in the public is another important factor in
+      this relationship and that addressing trust concerns on both sides may improve it. We
+      conducted two studies of police trust in the public. The results suggested that the more
+      police trust the public, the more constructive risks they take in performing their jobs.
+      Based on our results, we highlight the importance of reciprocity and attempting to
+      simultaneously increase both police and public trust to improve their relationship. Measures
+      developed for these studies may inform future research on police trust in the public and
+      develop interventions to improve it.
+
+  - key: mourtgos2024speaking
+    title: "Speaking of Reform: Experimental Insights into Influencing Police Executives' Perspectives on Civilian Oversight"
+    handle: Speaking of Reform
+    authors: [Scott M. Mourtgos, Ian T. Adams, Joshua McCrain, Kaylyn Jackson Schiff, Daniel S. Schiff]
+    year: 2024
+    venue: "Criminology & Public Policy"
+    url: https://doi.org/10.1111/1745-9133.12674
+    abstract: >
+      This study investigates how information about public opinion and peer practices influences
+      police executives' views on civilian review boards. We applied structural topic modeling in
+      an experimental paradigm, a novel approach diverging from traditional experimental survey
+      methods, to the open‐ended responses of 1331 police executives collected in an original
+      survey experiment. This technique enables the capture of subtle shifts in belief directly
+      from the executives' own words. The experiment systematically varied the information provided
+      to police executives, including state‐level public opinion data from a representative sample
+      of 16,840 U.S. residents, and peer practices in major city police agencies. Our findings
+      reveal that police executives, although generally aligned in their views, demonstrate a
+      readiness to update their beliefs when presented with cohesive local public opinion and
+      information about peer practices in policing. In a democratic society, the core policy
+      beliefs of police executives critically shape the existence and efficacy of civilian
+      oversight mechanisms. Our findings demonstrate the adaptability of police executives in
+      updating their policy positions, reflecting their commitment to informed decision making in
+      response to the dynamic nature of police governance. We find that police executives are
+      willing to update their beliefs related to the public's ability to oversee policing in an
+      unbiased and qualified manner when presented with information about reforms adopted by peer
+      agencies. In contrast, information about public demand for more aggressive forms of oversight
+      can lead to a backlash, increasing the likelihood of police executives to favor existing
+      oversight mechanisms and to doubt the public's qualification. For executives, reformers, and
+      scholars, these findings highlight the limitations of public opinion and benefits of peer
+      influence as mechanisms for policy learning in policing.
+
+  - key: wise2024chapter
+    title: "A New Direction in Police-Public Trust Research: Exploring Trust from Both Perspectives"
+    handle: Trust from Both Perspectives (chapter)
+    authors: [Richard A. Wise, Roger C. Mayer, Scott M. Mourtgos, Holly P. O’Rourke]
+    year: 2024
+    venue: "Book chapter, A Research Agenda for Trust (Edward Elgar)"
+    url: https://doi.org/10.4337/9781802200942.00019
+    abstract: >
+      To understand and improve the police-public relationship it is essential to study not only
+      public trust in the police, but also police trust in the public. This dual perspective is
+      essential because trust is a reciprocal relationship. Consequently, one party’s level of
+      trust affects the other party’s level of trust. In this chapter, we discuss two studies we
+      conducted about police trust in the public that used Mayer, Davis, & Schoorman’s model of
+      trust. Next, we examine several reforms that may improve police trust in the public, but
+      which require additional research to confirm their usefulness. We also briefly discuss why
+      some minorities may not trust the police. In addition, we examine three reforms that may
+      increase public trust in the police, but which require more research to determine their
+      efficacy and cost effectiveness. Lastly, we delineate some suggestions for future research on
+      the police-public relationship.
+
+  - key: adams2021bwc
+    title: "High-Stakes Administrative Discretion: What Drives Body-Worn Camera Activations?"
+    handle: "What Drives Body-Worn Camera Activations?"
+    authors: [Ian T. Adams, Scott M. Mourtgos, Sharon H. Mastracci]
+    year: 2021
+    posted: 2019
+    venue: Public Administration Review
+    url: https://doi.org/10.1111/puar.13339
+    abstract: >
+      Administrative discretion can range from benign to troubling, and law enforcement officers
+      possess the power to use physical violence in the discharge of their duties. Body‐worn
+      cameras (BWCs) are a workplace surveillance technology intended to monitor officer behavior
+      in the field, but officers exercise discretion over whether or not to activate their cameras.
+      So, what drives officers to activate BWCs? Combining unique survey and administrative data,
+      three competing explanations of BWC activation are compared in one department: Officer
+      demographics, job function, and attitudes. Job function covariates offer robust predictive
+      power of BWC activation frequency. Demographics do not predict BWC activations except rank,
+      which negatively correlates with activation. Though the bulk of attitudinal measures do not
+      predict BWC activations, negative relationships are noted with how officers perceive BWCs to
+      impact their professional discretion, and their belief that cameras expose officers to public
+      outrage and disapproval.
+
+  - key: mourtgos2020trust
+    title: "The Overlooked Perspective of Police Trust in the Public: Measurement and Effects on Police Job Behaviors"
+    handle: Police Trust in the Public
+    authors: [Scott M. Mourtgos, Roger C. Mayer, Richard A. Wise, Holly P. O’Rourke]
+    year: 2020
+    posted: 2017
+    venue: Criminal Justice Policy Review
+    url: https://doi.org/10.1177/0887403419851850
+    abstract: >
+      Many studies have looked at the public’s trust in the police, but very few have examined
+      police trust in the public. Based on Mayer, Davis, and Schoorman’s model of trust, we
+      conducted two studies. The first study created scales measuring the antecedents of trust and
+      assessed police trust in the public based on a survey of 990 police officers from across the
+      United States. The second study used the trust measures developed in the first study, as well
+      as supervisors’ evaluations and archival performance data, in a study of the job performance
+      of 135 police officers. We found that officers who had greater trust in the public engaged in
+      more proactive policing and made more arrests. We discuss the implications of these findings,
+      including what they mean for police officers and the communities they serve.
+
+
+  # --- Use of force and public judgment ---------------------------------------------------------------
+  - key: adams2026avertogenic
+    title: "Avertogenic Deaths: How Upstream Justice Decisions Shape Police Lethal Force"
+    handle: Avertogenic Deaths
+    authors: [Ian T. Adams, Matthew W. Logan, Scott M. Mourtgos]
+    year: 2026
+    venue: Theory and Society
+    url: https://doi.org/10.1007/s11186-026-09737-4
+    abstract: >
+      Each year, roughly 1,100 people are fatally shot by U.S. police, and nearly as many are shot
+      and survive. Research on these shootings typically begins and ends at the encounter—suspect
+      behavior, officer perception, situational features. We propose an earlier starting point.
+      Avertogenic police killings are downstream lethal encounters enabled by upstream court
+      decisions about sentencing, diversion, and release. The framework treats police shootings as
+      system outputs shaped by who remains at liberty and therefore at risk of police contact.
+      Using a conceptual model and Monte Carlo simulation calibrated to national data on felony
+      sentencing, recidivism, and police-involved mortality, we show how marginal reductions in
+      incapacitation can increase the population-level hazard of lethal force by returning
+      higher-risk individuals to the community. This is not an argument for harsher sentencing;
+      mass incarceration carries well-documented harms of its own. Rather, the avertogenic
+      framework clarifies a trade-off that neither the policing nor the corrections literature has
+      systematically addressed—bridging two research traditions that rarely speak to each other.
+
+  - key: mourtgos2026barnes
+    title: "Assessing “Reasonable” Police Uses of Force After Barnes v. Felix: How Time Framing Affects Public Perceptions"
+    handle: “Reasonable” Force After Barnes v. Felix
+    authors: [Scott M. Mourtgos, Ian T. Adams, Kyle McLean, Seth W. Stoughton, Geoffrey P. Alpert]
+    year: 2026
+    venue: Police Quarterly
+    url: https://doi.org/10.1177/10986111261462411
+    abstract: >
+      Recent Supreme Court doctrine rejects a narrow “moment of threat” lens in favor of evaluating
+      police use-of-force under the totality of the circumstances. Whether expanding the temporal
+      frame changes how reasonableness and culpability are assigned remains unclear. We test this
+      question using a nationally stratified experiment fielded the day Barnes v. Felix was decided
+      (N = 2,401). Participants were randomly assigned to view one of three temporally distinct
+      dashcam clips from the Barnes incident: a four-second final frame, a thirteen-second
+      partial-context clip, or an approximately two-minute totality-of-circumstances clip.
+      Respondents then evaluated officer reasonableness, responsibility, criminal liability, and
+      internal discipline. Expansion beyond the final frame reduced perceived reasonableness and
+      increased punitiveness. However, effects were non-linear: limited additional context produced
+      the strongest condemnation, while full context tempered reactions. Temporal framing shapes
+      public evaluations of police use-of-force, with the direction and magnitude of effects
+      dependent on what the selected temporal frame reveals.
+
+  - key: mourtgos2026headlines
+    title: "News Headline Themes and Approval of Police Use-of-Force: Evidence from a National Survey Experiment"
+    handle: News Headlines and Approval of Police Force
+    authors: [Scott M. Mourtgos]
+    year: 2026
+    posted: 2025
+    venue: Journal of Experimental Criminology
+    url: https://doi.org/10.1007/s11292-026-09756-2
+    abstract: >
+      This study tests whether headline themes from news coverage of police use-of-force influence
+      general public approval of legally reasonable police use-of-force. In a between-subjects
+      survey experiment (N = 2,495), a nationally stratified sample of U.S. adults was randomly
+      assigned to view four real newspaper headlines representing one of four thematic conditions
+      or a neutral control. The headline themes were derived from a structural topic model of three
+      decades of news coverage. Respondents then completed three items measuring approval of police
+      use-of-force. Treatment effects were estimated using Bayesian model averaging across four
+      ordinal regression models. Protest & Reform and Race–themed headlines reduced approval by
+      about 7% points relative to control. National Politics–themed headlines showed a smaller and
+      more uncertain reduction. Official Statements produced no detectable difference. Headline
+      themes from real news coverage can influence general attitudes toward police use-of-force.
+
+  - key: mourtgos2026pursuits
+    title: "Risk and Public Judgments on Police Pursuits: A Nationally Representative Conjoint Experiment"
+    handle: Public Judgments on Police Pursuits
+    authors: [Scott M. Mourtgos, Ian T. Adams, Kyle McLean, Geoffrey P. Alpert]
+    year: 2026
+    posted: 2025
+    venue: Police Quarterly
+    url: https://doi.org/10.1177/10986111251412794
+    abstract: >
+      Police vehicle pursuits emphasize a central tension between law enforcement imperatives and
+      public safety. While modern policies emphasize balancing apprehension needs against risks of
+      continuation, little is known about whether public intuitions mirror this framework. We
+      address this gap using a nationally representative conjoint experiment (N = 3,334) that
+      varied eleven contextual factors across randomized pursuit scenarios. Respondents rated
+      perceived risk, indicated whether pursuits should be terminated, and made forced-choice
+      tradeoffs. Across all outcomes, high-risk situational factors (e.g., high speeds, adverse
+      weather, heavy traffic, urban settings, etc.) increased perceived danger and termination
+      support, while more serious underlying offenses, particularly violent felonies, reduced it.
+      These patterns align with the proportional balancing logic embedded in contemporary policy
+      and training. Findings suggest restrictive, risk-sensitive pursuit policies are broadly
+      consistent with public expectations, though tolerance for risk in violent felony cases may
+      limit support for outright prohibitions.
+
+  - key: adams2025handbook
+    title: "Police Use of Force: Theory, Practice and Research"
+    handle: Police Use of Force (handbook chapter)
+    authors: [Ian T. Adams, Scott M. Mourtgos, Geoffrey P. Alpert]
+    year: 2025
+    venue: "Book chapter, Research Handbook on Violent Crime and Society (Edward Elgar)"
+    url: https://doi.org/10.4337/9781035317868.00042
+    # abstract from the publisher's page (OpenAlex has none)
+    abstract: >
+      Police use force to protect themselves and others and enforce the law, but when improperly
+      used, this power can lead to significant harm and undermine public trust. The complexities of
+      police use of force are examined through key theories, practical advancements and empirical
+      studies. The Threat Assessment Model explains how officers determine appropriate force levels
+      by assessing ability, opportunity and intent. Authority Maintenance Theory highlights the
+      balance of power in police-citizen interactions and underscores the importance of maintaining
+      authority. Empirical studies reveal how factors like officer characteristics, suspect
+      behavior and situational context influence use-of-force decisions. Technological
+      advancements, including body-worn cameras and non-lethal weapons, have reshaped police
+      practices and influenced public perceptions. High-profile cases, like those of George Floyd
+      and Tyre Nichols, show the potential severe consequences of improper use of force. Ongoing
+      empirical research is crucial to improving police practices and enhancing theoretical
+      frameworks.
+
+  - key: adams2024defanged
+    title: De-fanged
+    authors: [Ian T. Adams, Scott M. Mourtgos, Kyle McLean, Geoffrey P. Alpert]
+    year: 2024
+    posted: 2023
+    venue: Journal of Experimental Criminology
+    url: https://doi.org/10.1007/s11292-023-09553-1
+    abstract: >
+      Test the immediate and sustained impact of suspending a police K9 program on officer injury,
+      suspect injury, and suspect resistance rates. A large municipal policing agency housing one
+      of the oldest K9 programs in the USA suddenly terminated the program at the close of summer
+      2020. We exploit this change as a natural experiment to test three hypotheses related to
+      rates of injuries (officer and suspect) and resisting arrest. We use Bayesian modeling in an
+      interrupted time series analysis to measure the immediate and long-term effects of the K9
+      apprehension program’s suspension on our hypotheses. The sudden suspension of K9 apprehension
+      was not associated with a statistical increase in officer or suspect injury, or suspect
+      resistance, during felony arrests. As police agencies, communities, and stakeholders
+      renegotiate the risks of policing, constraints on using police K9s are unlikely to impact
+      aggregate officer or suspect safety negatively.
+
+  - key: mourtgos2024dissertation
+    title: "The Stories We Tell: Big Data Insights on the Intersection of Media Narratives, Public Opinion, and Police Use-of-Force"
+    handle: The Stories We Tell (dissertation)
+    authors: [Scott M. Mourtgos]
+    year: 2024
+    venue: "Ph.D. dissertation, University of Utah"
+    url: https://www.proquest.com/docview/3119868274
+    # abstract is quoted from your 'Decoding the Narrative' blog post; replace it with the dissertation abstract
+    abstract: >
+      What is largely missing from the literature, and what impedes a better understanding of media
+      effects on public opinion of police use-of-force, is longitudinal work with large corpora of
+      news stories. I aimed to begin to fill in that gap in our understanding with my dissertation
+      work. I have compiled a new dataset of 259,575 English-language media stories mentioning
+      police use of force within the United States, covering the period of 1990 to 2021.
+
+  - key: mourtgos2022ordinality
+    title: Challenging the Ordinality of Police Use-of-Force Policy
+    authors: [Scott M. Mourtgos, Ian T. Adams, Samuel Baty]
+    year: 2022
+    venue: Criminal Justice Policy Review
+    url: https://doi.org/10.1177/08874034211038346
+    abstract: >
+      Most use-of-force policies utilized by U.S. police agencies make fundamental ordinal
+      assumptions about officers’ force responses to subject resistance. These policies consist of
+      varying levels of force and resistance along an ordinally ranked continuum of severity. We
+      empirically tested the ordinal assumptions that are ubiquitous to police use-of-force
+      continua within the United States using 1 year’s use-of-force data from a municipal police
+      department. Applying a quantitative technique known as categorical regression with optimal
+      scaling, we found the assumptions of ordinality within the studied department’s use-of-force
+      continuum (which is similar to many police use-of-force continua within the United States)
+      are not met. Specifying physical force as a “lower” force option than less-lethal tools is
+      associated with increased officer injury and decreased subject injury. Our findings call into
+      question use-of-force continua featuring ordinal rankings for varying categories of
+      less-lethal force.
+
+  - key: mourtgos2020perceptions
+    title: "Assessing Public Perceptions of Police Use-of-Force: Legal Reasonableness and Community Standards"
+    handle: Public Perceptions of Police Use-of-Force
+    authors: [Scott M. Mourtgos, Ian T. Adams]
+    year: 2020
+    venue: Justice Quarterly
+    url: https://doi.org/10.1080/07418825.2019.1679864
+    abstract: >
+      How do public expectations of police use-of-force align with the strict professional and
+      legal guidelines under which police officers train and operate? This is a largely unexamined
+      but salient question in the use-of-force literature and is important given the ongoing public
+      discourse regarding police use-of-force, community standards, and perceived gaps between the
+      two. This study focuses on two main research questions: Are substantial portions of the
+      public predisposed to disapprove of legally reasonable police use-of-force? If so, what are
+      the principal correlates of those disapproving attitudes? We analyze responses (n = 20,781)
+      to General Social Survey (GSS) questions from 1990 through 2018 entailing police use-of-force
+      scenarios that are prima facie legally reasonable. We find a substantial proportion of GSS
+      respondents have expressed their disapproval of legally reasonable, justifiable police
+      uses-of-force over the entire period, and such disapproval has increased over time. Causes
+      and policy implications of this misalignment are discussed.
