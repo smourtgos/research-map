@@ -24,13 +24,15 @@ never synced or committed.
 
 ## Publish
 
-Push this folder to a GitHub repository, then in **Settings → Pages** set **Source** to
-**GitHub Actions**. Each push rebuilds the map from the YAML files and publishes it at
-`https://<username>.github.io/<repository>/`. To put the map on another page, such as the
-homepage, add one line where it should appear:
+This folder is the GitHub repository
+[smourtgos/research-map](https://github.com/smourtgos/research-map). Each push to `main` makes
+GitHub Actions rebuild the map from the YAML files and publish it to GitHub Pages at
+<https://smourtgos.github.io/research-map/> (about a minute). The Publications page of
+smourtgos.netlify.app loads the map from there with one line, so it updates by itself:
 
 ```html
-<script src="https://<username>.github.io/<repository>/research-map.js"></script>
+<div data-research-map></div>
+<script is:inline src="https://smourtgos.github.io/research-map/research-map.js"></script>
 ```
 
 For everything else (layout options, overlapping themes, how links are computed) see the

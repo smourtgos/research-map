@@ -71,7 +71,16 @@ already there.
   `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt && .venv/bin/python build.py`.
 - **Publishing:** the only publish path is a push to GitHub, where the Action rebuilds `site/`
   from the committed YAML. Never hand-copy a local `site/` folder onto a website, because it can be
-  out of date on either machine.
+  out of date on either machine. Run `git pull` before editing on either Mac.
+- **Where it lives:** repo https://github.com/smourtgos/research-map (public; Pages source is
+  GitHub Actions); live map at https://smourtgos.github.io/research-map/. The website
+  (repo `smourtgos/academic-website`, Astro on Netlify) shows it at the top of
+  `src/pages/publications/index.astro` with a `<script is:inline src=".../research-map.js">` tag,
+  inside a white panel because the map has no dark-mode colors.
+- **Previewing the website locally:** on this Mac iCloud had offloaded most of the website's
+  `node_modules` (and old git pack files), so `npm run dev` hangs there with no output. To
+  preview, clone the website from GitHub into a temp folder and run `npm ci` there, or run
+  `npm ci` in the website folder itself.
 - No secrets are needed.
 
 ## Status
@@ -83,3 +92,6 @@ already there.
 - 2026-12-18: added the Policing technology theme, giving 51 entries, 7 themes and 82 links (36
   across themes). Added a hand link from license plate readers to drones. Checked on desktop and
   phone; the phone layout is tighter with seven themes.
+- 2026-12-18: published at https://smourtgos.github.io/research-map/. The first Actions run passed,
+  and its research-map.js is byte-identical to the local build. The website change (map on the
+  Publications page) was previewed locally and is waiting for Scott's OK to push.
