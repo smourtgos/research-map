@@ -94,4 +94,5 @@ already there.
   phone; the phone layout is tighter with seven themes.
 - 2026-12-18: published at https://smourtgos.github.io/research-map/. The first Actions run passed,
   and its research-map.js is byte-identical to the local build. The website change (map on the
-  Publications page) was previewed locally and is waiting for Scott's OK to push.
+  Publications page) was previewed locally, then pushed at Scott's request (academic-website
+  commit 9d8353e). Live at https://smourtgos.netlify.app/publications/ about 30 s later.
